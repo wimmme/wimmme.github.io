@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: '0 4 2 * *'  # 2e van de maand om 04:00 UTC
   workflow_dispatch:
+permissions:
+  contents: write  # nodig om tariffs.json terug te pushen
 jobs:
   scrape:
     runs-on: ubuntu-latest
