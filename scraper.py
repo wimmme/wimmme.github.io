@@ -15,6 +15,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import io
 import json
 import logging
 import re
@@ -33,7 +34,7 @@ DURFBESPAREN_BASE = "https://www.durfbesparen.be"
 
 # Per leverancier: relatief pad naar het archief op durfbesparen.be
 SUPPLIER_ARCHIVES: Dict[str, str] = {
-    "engie": "/energie/tariefkaarten/1-engie/1-4301-dynamic",
+    "engie": "/merken/1-engie/1-4301-dynamic",  # oud pad /energie/tariefkaarten/... stuurt hierheen door
     # Voeg hier andere leveranciers toe als je een parser schrijft, bv:
     # "frank": "/energie/tariefkaarten/X-frank-energie/X-Y-dynamic",
     # "luminus": "/energie/tariefkaarten/X-luminus/X-Y-dynamic-online",
@@ -87,17 +88,12 @@ def fetch_text(url: str) -> str:
 
 def pdf_text(pdf_bytes: bytes) -> str:
     """Extract alle tekst uit een PDF."""
-    tmp = Path("/tmp/_tariff_temp.pdf")
-    tmp.write_bytes(pdf_bytes)
-    try:
-        out: List[str] = []
-        with pdfplumber.open(tmp) as pdf:
-            for page in pdf.pages:
-                t = page.extract_text() or ""
-                out.append(t)
-        return "\n".join(out)
-    finally:
-        tmp.unlink(missing_ok=True)
+    # Rechtstreeks uit het geheugen: geen tijdelijk bestand nodig (werkt ook op Windows)
+    out: List[str] = []
+    with pdfplumber.open(io.BytesIO(pdf_bytes)) as pdf:
+        for page in pdf.pages:
+            out.append(page.extract_text() or "")
+    return "\n".join(out)
 
 
 # ---------------------------------------------------------------------------
@@ -111,13 +107,16 @@ def fetch_archive_links(supplier_id: str) -> Dict[str, str]:
     url = DURFBESPAREN_BASE + SUPPLIER_ARCHIVES[supplier_id]
     html = fetch_text(url)
 
-    # Patroon zoekt PDF-links met titel zoals: "Tariefkaart Engie Dynamic Februari 2026"
+    # PDF-links zoals .../tariffcard/1333148/nl-be-engie-dynamic-electricity-december-2026.pdf
+    # (maand en jaar staan in de bestandsnaam; de pagina toont ook kaarten van andere leveranciers)
     pattern = re.compile(
-        r'href="(https://[^"]+\.pdf)"\s+title="[^"]*?\b(\w+)\s+(\d{4})"',
+        r'href="(https://[^"]+/tariffcard/\d+/([^"/]+)-([a-z]+)-(\d{4})\.pdf)"',
         re.IGNORECASE,
     )
     result: Dict[str, str] = {}
-    for pdf_url, month_dutch, year in pattern.findall(html):
+    for pdf_url, name, month_dutch, year in pattern.findall(html):
+        if supplier_id not in name.lower():
+            continue
         m = DUTCH_MONTHS.get(month_dutch.lower())
         if not m:
             continue
@@ -144,12 +143,14 @@ class TariffData:
     regions: Dict[str, Dict[str, float]] = field(default_factory=dict)
 
     def to_json(self) -> dict:
+        # Zelfde formaat als index.html verwacht: A als factor op de prijs in c€/kWh
+        # (tariefkaart: B + A x eSpot_15 met eSpot in €/MWh -> A x 10), B in c€/kWh.
         d = {
-            "aankoop": {"A": self.aankoop_A, "B": self.aankoop_B},
-            "verkoop": {"A": self.verkoop_A, "B": self.verkoop_B},
+            "aankoop": {"A_excl_btw": round(self.aankoop_A * 10, 6), "B_excl_btw": self.aankoop_B},
+            "verkoop": {"A": round(self.verkoop_A * 10, 6), "B": self.verkoop_B},
         }
         if self.wkk_gsc is not None:
-            d["wkk_gsc"] = self.wkk_gsc
+            d["wkk_gsc_combined"] = self.wkk_gsc
         if self.wkk is not None:
             d["wkk"] = self.wkk
         if self.gsc is not None:
@@ -221,6 +222,8 @@ def parse_engie_pdf(text: str) -> TariffData:
         if not key:
             log.warning("Onbekende Fluvius regio: %r", raw_name)
             continue
+        if key in regions:
+            continue  # eerste tabel = digitale meter; de tweede (analoge meter) overslaan
         regions[key] = {
             "capaciteit": to_float(m.group(2)),
             "netkosten": to_float(m.group(3)),
@@ -336,11 +339,11 @@ def main(argv: Optional[List[str]] = None) -> int:
             log.error("[%s] mislukt: %s", supplier_id, e)
             continue
         output["suppliers"][supplier_id] = {
-            "name": supplier_id.title(),
+            "name": {"engie": "Engie Dynamic"}.get(supplier_id, supplier_id.title()),
             "tariffs": tariffs,
         }
 
-    Path(args.output).write_text(json.dumps(output, indent=2, ensure_ascii=False))
+    Path(args.output).write_text(json.dumps(output, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     log.info("Geschreven naar %s (%d leveranciers)", args.output, len(output["suppliers"]))
     return 0
 

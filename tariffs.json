@@ -1,6 +1,5 @@
 {
-  "lastUpdated": "2026-05-07T15:30:00Z",
-  "_note": "Seed data extracted from durfbesparen.be PDFs. Run scraper.py to refresh.",
+  "lastUpdated": "2026-12-30T16:16:56.786618+00:00",
   "common": {
     "btw": 1.06,
     "accijns_3000_20000_kWh": 4.4732,
@@ -139,8 +138,63 @@
     "engie": {
       "name": "Engie Dynamic",
       "tariffs": {
-        "2025-03": {
-          "_source": "https://dtcmedia.s3.eu-central-1.amazonaws.com/tariffcard/1235813/nl-be-engie-dynamic-electricity-maart-2025.pdf",
+        "2025-01": {
+          "aankoop": {
+            "A_excl_btw": 1.0,
+            "B_excl_btw": 1.102
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.305
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 5.03288,
+          "energiebijdrage": 0.20417,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 53.2565,
+              "netkosten": 5.99008,
+              "netkostenExclNacht": 4.97793
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.5556,
+              "netkosten": 6.20395,
+              "netkostenExclNacht": 5.22782
+            },
+            "imewo": {
+              "capaciteit": 56.4367,
+              "netkosten": 6.24373,
+              "netkostenExclNacht": 5.21055
+            },
+            "kempen": {
+              "capaciteit": 56.2987,
+              "netkosten": 6.43857,
+              "netkostenExclNacht": 5.33659
+            },
+            "limburg": {
+              "capaciteit": 51.8057,
+              "netkosten": 6.7974,
+              "netkostenExclNacht": 5.6336
+            },
+            "middenVlaanderen": {
+              "capaciteit": 51.9852,
+              "netkosten": 5.60719,
+              "netkostenExclNacht": 4.72563
+            },
+            "west": {
+              "capaciteit": 60.3483,
+              "netkosten": 7.46648,
+              "netkostenExclNacht": 6.13985
+            },
+            "zenneDijle": {
+              "capaciteit": 59.1475,
+              "netkosten": 6.42466,
+              "netkostenExclNacht": 5.4073
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1195968/nl-be-engie-dynamic-electricity-januari-2025.pdf"
+        },
+        "2025-02": {
           "aankoop": {
             "A_excl_btw": 1.0,
             "B_excl_btw": 1.316
@@ -150,43 +204,501 @@
             "B": -1.305
           },
           "wkk_gsc_combined": 1.582,
+          "accijns": 5.03288,
+          "energiebijdrage": 0.20417,
           "regions": {
             "antwerpen": {
+              "capaciteit": 53.2565,
               "netkosten": 5.99008,
-              "capaciteit": 53.2565
+              "netkostenExclNacht": 4.97793
             },
             "halleVilvoorde": {
+              "capaciteit": 59.5556,
               "netkosten": 6.20395,
-              "capaciteit": 59.5556
+              "netkostenExclNacht": 5.22782
             },
             "imewo": {
+              "capaciteit": 56.4367,
               "netkosten": 6.24373,
-              "capaciteit": 56.4367
+              "netkostenExclNacht": 5.21055
             },
             "kempen": {
+              "capaciteit": 56.2987,
               "netkosten": 6.43857,
-              "capaciteit": 56.2987
+              "netkostenExclNacht": 5.33659
             },
             "limburg": {
+              "capaciteit": 51.8057,
               "netkosten": 6.7974,
-              "capaciteit": 51.8057
+              "netkostenExclNacht": 5.6336
             },
             "middenVlaanderen": {
+              "capaciteit": 51.9852,
               "netkosten": 5.60719,
-              "capaciteit": 51.9852
+              "netkostenExclNacht": 4.72563
             },
             "west": {
+              "capaciteit": 60.3483,
               "netkosten": 7.46648,
-              "capaciteit": 60.3483
+              "netkostenExclNacht": 6.13985
             },
             "zenneDijle": {
+              "capaciteit": 59.1475,
               "netkosten": 6.42466,
-              "capaciteit": 59.1475
+              "netkostenExclNacht": 5.4073
             }
-          }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1216460/nl-be-engie-dynamic-electricity-februari-2025.pdf"
         },
-        "2026-02": {
-          "_source": "https://dtcmedia.s3.eu-central-1.amazonaws.com/tariffcard/1324840/nl-be-engie-dynamic-electricity-februari-2026.pdf",
+        "2025-03": {
+          "aankoop": {
+            "A_excl_btw": 1.0,
+            "B_excl_btw": 1.316
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.305
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 5.03288,
+          "energiebijdrage": 0.20417,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 53.2565,
+              "netkosten": 5.99008,
+              "netkostenExclNacht": 4.97793
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.5556,
+              "netkosten": 6.20395,
+              "netkostenExclNacht": 5.22782
+            },
+            "imewo": {
+              "capaciteit": 56.4367,
+              "netkosten": 6.24373,
+              "netkostenExclNacht": 5.21055
+            },
+            "kempen": {
+              "capaciteit": 56.2987,
+              "netkosten": 6.43857,
+              "netkostenExclNacht": 5.33659
+            },
+            "limburg": {
+              "capaciteit": 51.8057,
+              "netkosten": 6.7974,
+              "netkostenExclNacht": 5.6336
+            },
+            "middenVlaanderen": {
+              "capaciteit": 51.9852,
+              "netkosten": 5.60719,
+              "netkostenExclNacht": 4.72563
+            },
+            "west": {
+              "capaciteit": 60.3483,
+              "netkosten": 7.46648,
+              "netkostenExclNacht": 6.13985
+            },
+            "zenneDijle": {
+              "capaciteit": 59.1475,
+              "netkosten": 6.42466,
+              "netkostenExclNacht": 5.4073
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1235813/nl-be-engie-dynamic-electricity-maart-2025.pdf"
+        },
+        "2025-04": {
+          "aankoop": {
+            "A_excl_btw": 1.0,
+            "B_excl_btw": 1.316
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.305
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 5.03288,
+          "energiebijdrage": 0.20417,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 53.2565,
+              "netkosten": 5.99008,
+              "netkostenExclNacht": 4.97793
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.5556,
+              "netkosten": 6.20395,
+              "netkostenExclNacht": 5.22782
+            },
+            "imewo": {
+              "capaciteit": 56.4367,
+              "netkosten": 6.24373,
+              "netkostenExclNacht": 5.21055
+            },
+            "kempen": {
+              "capaciteit": 56.2987,
+              "netkosten": 6.43857,
+              "netkostenExclNacht": 5.33659
+            },
+            "limburg": {
+              "capaciteit": 51.8057,
+              "netkosten": 6.7974,
+              "netkostenExclNacht": 5.6336
+            },
+            "middenVlaanderen": {
+              "capaciteit": 51.9852,
+              "netkosten": 5.60719,
+              "netkostenExclNacht": 4.72563
+            },
+            "west": {
+              "capaciteit": 60.3483,
+              "netkosten": 7.46648,
+              "netkostenExclNacht": 6.13985
+            },
+            "zenneDijle": {
+              "capaciteit": 59.1475,
+              "netkosten": 6.42466,
+              "netkostenExclNacht": 5.4073
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1255755/nl-be-engie-dynamic-electricity-april-2025.pdf"
+        },
+        "2025-05": {
+          "aankoop": {
+            "A_excl_btw": 1.0,
+            "B_excl_btw": 1.316
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.305
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 5.03288,
+          "energiebijdrage": 0.20417,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 53.2565,
+              "netkosten": 5.99008,
+              "netkostenExclNacht": 4.97793
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.5556,
+              "netkosten": 6.20395,
+              "netkostenExclNacht": 5.22782
+            },
+            "imewo": {
+              "capaciteit": 56.4367,
+              "netkosten": 6.24373,
+              "netkostenExclNacht": 5.21055
+            },
+            "kempen": {
+              "capaciteit": 56.2987,
+              "netkosten": 6.43857,
+              "netkostenExclNacht": 5.33659
+            },
+            "limburg": {
+              "capaciteit": 51.8057,
+              "netkosten": 6.7974,
+              "netkostenExclNacht": 5.6336
+            },
+            "middenVlaanderen": {
+              "capaciteit": 51.9852,
+              "netkosten": 5.60719,
+              "netkostenExclNacht": 4.72563
+            },
+            "west": {
+              "capaciteit": 60.3483,
+              "netkosten": 7.46648,
+              "netkostenExclNacht": 6.13985
+            },
+            "zenneDijle": {
+              "capaciteit": 59.1475,
+              "netkosten": 6.42466,
+              "netkostenExclNacht": 5.4073
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1278438/nl-be-engie-dynamic-electricity-mei-2025.pdf"
+        },
+        "2025-06": {
+          "aankoop": {
+            "A_excl_btw": 1.0,
+            "B_excl_btw": 1.316
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.305
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 5.03288,
+          "energiebijdrage": 0.20417,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 53.2565,
+              "netkosten": 5.99008,
+              "netkostenExclNacht": 4.97793
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.5556,
+              "netkosten": 6.20395,
+              "netkostenExclNacht": 5.22782
+            },
+            "imewo": {
+              "capaciteit": 56.4367,
+              "netkosten": 6.24373,
+              "netkostenExclNacht": 5.21055
+            },
+            "kempen": {
+              "capaciteit": 56.2987,
+              "netkosten": 6.43857,
+              "netkostenExclNacht": 5.33659
+            },
+            "limburg": {
+              "capaciteit": 51.8057,
+              "netkosten": 6.7974,
+              "netkostenExclNacht": 5.6336
+            },
+            "middenVlaanderen": {
+              "capaciteit": 51.9852,
+              "netkosten": 5.60719,
+              "netkostenExclNacht": 4.72563
+            },
+            "west": {
+              "capaciteit": 60.3483,
+              "netkosten": 7.46648,
+              "netkostenExclNacht": 6.13985
+            },
+            "zenneDijle": {
+              "capaciteit": 59.1475,
+              "netkosten": 6.42466,
+              "netkostenExclNacht": 5.4073
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1300499/nl-be-engie-dynamic-electricity-juni-2025.pdf"
+        },
+        "2025-07": {
+          "aankoop": {
+            "A_excl_btw": 1.019,
+            "B_excl_btw": 1.3163
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.305
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 5.03288,
+          "energiebijdrage": 0.20417,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 53.2565,
+              "netkosten": 5.99008,
+              "netkostenExclNacht": 4.97793
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.5556,
+              "netkosten": 6.20395,
+              "netkostenExclNacht": 5.22782
+            },
+            "imewo": {
+              "capaciteit": 56.4367,
+              "netkosten": 6.24373,
+              "netkostenExclNacht": 5.21055
+            },
+            "kempen": {
+              "capaciteit": 56.2987,
+              "netkosten": 6.43857,
+              "netkostenExclNacht": 5.33659
+            },
+            "limburg": {
+              "capaciteit": 51.8057,
+              "netkosten": 6.7974,
+              "netkostenExclNacht": 5.6336
+            },
+            "middenVlaanderen": {
+              "capaciteit": 51.9852,
+              "netkosten": 5.60719,
+              "netkostenExclNacht": 4.72563
+            },
+            "west": {
+              "capaciteit": 60.3483,
+              "netkosten": 7.46648,
+              "netkostenExclNacht": 6.13985
+            },
+            "zenneDijle": {
+              "capaciteit": 59.1475,
+              "netkosten": 6.42466,
+              "netkostenExclNacht": 5.4073
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1317797/nl-be-engie-dynamic-electricity-juli-2025.pdf"
+        },
+        "2025-08": {
+          "aankoop": {
+            "A_excl_btw": 1.019,
+            "B_excl_btw": 1.3163
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.305
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 5.03288,
+          "energiebijdrage": 0.20417,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 53.2565,
+              "netkosten": 5.99008,
+              "netkostenExclNacht": 4.97793
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.5556,
+              "netkosten": 6.20395,
+              "netkostenExclNacht": 5.22782
+            },
+            "imewo": {
+              "capaciteit": 56.4367,
+              "netkosten": 6.24373,
+              "netkostenExclNacht": 5.21055
+            },
+            "kempen": {
+              "capaciteit": 56.2987,
+              "netkosten": 6.43857,
+              "netkostenExclNacht": 5.33659
+            },
+            "limburg": {
+              "capaciteit": 51.8057,
+              "netkosten": 6.7974,
+              "netkostenExclNacht": 5.6336
+            },
+            "middenVlaanderen": {
+              "capaciteit": 51.9852,
+              "netkosten": 5.60719,
+              "netkostenExclNacht": 4.72563
+            },
+            "west": {
+              "capaciteit": 60.3483,
+              "netkosten": 7.46648,
+              "netkostenExclNacht": 6.13985
+            },
+            "zenneDijle": {
+              "capaciteit": 59.1475,
+              "netkosten": 6.42466,
+              "netkostenExclNacht": 5.4073
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1319036/nl-be-engie-dynamic-electricity-augustus-2025.pdf"
+        },
+        "2025-09": {
+          "aankoop": {
+            "A_excl_btw": 1.019,
+            "B_excl_btw": 1.3163
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.305
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 5.03288,
+          "energiebijdrage": 0.20417,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 53.2565,
+              "netkosten": 5.99008,
+              "netkostenExclNacht": 4.97793
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.5556,
+              "netkosten": 6.20395,
+              "netkostenExclNacht": 5.22782
+            },
+            "imewo": {
+              "capaciteit": 56.4367,
+              "netkosten": 6.24373,
+              "netkostenExclNacht": 5.21055
+            },
+            "kempen": {
+              "capaciteit": 56.2987,
+              "netkosten": 6.43857,
+              "netkostenExclNacht": 5.33659
+            },
+            "limburg": {
+              "capaciteit": 51.8057,
+              "netkosten": 6.7974,
+              "netkostenExclNacht": 5.6336
+            },
+            "middenVlaanderen": {
+              "capaciteit": 51.9852,
+              "netkosten": 5.60719,
+              "netkostenExclNacht": 4.72563
+            },
+            "west": {
+              "capaciteit": 60.3483,
+              "netkosten": 7.46648,
+              "netkostenExclNacht": 6.13985
+            },
+            "zenneDijle": {
+              "capaciteit": 59.1475,
+              "netkosten": 6.42466,
+              "netkostenExclNacht": 5.4073
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1319611/nl-be-engie-dynamic-electricity-september-2025.pdf"
+        },
+        "2025-10": {
+          "aankoop": {
+            "A_excl_btw": 1.019,
+            "B_excl_btw": 1.1636
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.3135
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 5.03288,
+          "energiebijdrage": 0.20417,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 53.2565,
+              "netkosten": 5.99008,
+              "netkostenExclNacht": 4.97793
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.5556,
+              "netkosten": 6.20395,
+              "netkostenExclNacht": 5.22782
+            },
+            "imewo": {
+              "capaciteit": 56.4367,
+              "netkosten": 6.24373,
+              "netkostenExclNacht": 5.21055
+            },
+            "kempen": {
+              "capaciteit": 56.2987,
+              "netkosten": 6.43857,
+              "netkostenExclNacht": 5.33659
+            },
+            "limburg": {
+              "capaciteit": 51.8057,
+              "netkosten": 6.7974,
+              "netkostenExclNacht": 5.6336
+            },
+            "middenVlaanderen": {
+              "capaciteit": 51.9852,
+              "netkosten": 5.60719,
+              "netkostenExclNacht": 4.72563
+            },
+            "west": {
+              "capaciteit": 60.3483,
+              "netkosten": 7.46648,
+              "netkostenExclNacht": 6.13985
+            },
+            "zenneDijle": {
+              "capaciteit": 59.1475,
+              "netkosten": 6.42466,
+              "netkostenExclNacht": 5.4073
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1320341/nl-be-engie-dynamic-electricity-oktober-2025.pdf"
+        },
+        "2025-11": {
           "aankoop": {
             "A_excl_btw": 1.019,
             "B_excl_btw": 1.0617
@@ -196,43 +708,333 @@
             "B": -1.2965
           },
           "wkk_gsc_combined": 1.582,
+          "accijns": 5.03288,
+          "energiebijdrage": 0.20417,
           "regions": {
             "antwerpen": {
-              "netkosten": 5.35329,
-              "capaciteit": 52.3679
+              "capaciteit": 53.2565,
+              "netkosten": 5.99008,
+              "netkostenExclNacht": 4.97793
             },
             "halleVilvoorde": {
-              "netkosten": 5.63676,
-              "capaciteit": 59.4055
+              "capaciteit": 59.5556,
+              "netkosten": 6.20395,
+              "netkostenExclNacht": 5.22782
             },
             "imewo": {
-              "netkosten": 5.54236,
-              "capaciteit": 57.453
+              "capaciteit": 56.4367,
+              "netkosten": 6.24373,
+              "netkostenExclNacht": 5.21055
             },
             "kempen": {
-              "netkosten": 6.33708,
-              "capaciteit": 59.5794
+              "capaciteit": 56.2987,
+              "netkosten": 6.43857,
+              "netkostenExclNacht": 5.33659
             },
             "limburg": {
-              "netkosten": 5.75257,
-              "capaciteit": 51.9898
+              "capaciteit": 51.8057,
+              "netkosten": 6.7974,
+              "netkostenExclNacht": 5.6336
             },
             "middenVlaanderen": {
-              "netkosten": 5.27945,
-              "capaciteit": 53.1314
+              "capaciteit": 51.9852,
+              "netkosten": 5.60719,
+              "netkostenExclNacht": 4.72563
             },
             "west": {
-              "netkosten": 6.69853,
-              "capaciteit": 60.5255
+              "capaciteit": 60.3483,
+              "netkosten": 7.46648,
+              "netkostenExclNacht": 6.13985
             },
             "zenneDijle": {
-              "netkosten": 5.87156,
-              "capaciteit": 59.4902
+              "capaciteit": 59.1475,
+              "netkosten": 6.42466,
+              "netkostenExclNacht": 5.4073
             }
-          }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1320625/nl-be-engie-dynamic-electricity-november-2025.pdf"
+        },
+        "2025-12": {
+          "aankoop": {
+            "A_excl_btw": 1.019,
+            "B_excl_btw": 1.0617
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.2965
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 5.03288,
+          "energiebijdrage": 0.20417,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 53.2565,
+              "netkosten": 5.99008,
+              "netkostenExclNacht": 4.97793
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.5556,
+              "netkosten": 6.20395,
+              "netkostenExclNacht": 5.22782
+            },
+            "imewo": {
+              "capaciteit": 56.4367,
+              "netkosten": 6.24373,
+              "netkostenExclNacht": 5.21055
+            },
+            "kempen": {
+              "capaciteit": 56.2987,
+              "netkosten": 6.43857,
+              "netkostenExclNacht": 5.33659
+            },
+            "limburg": {
+              "capaciteit": 51.8057,
+              "netkosten": 6.7974,
+              "netkostenExclNacht": 5.6336
+            },
+            "middenVlaanderen": {
+              "capaciteit": 51.9852,
+              "netkosten": 5.60719,
+              "netkostenExclNacht": 4.72563
+            },
+            "west": {
+              "capaciteit": 60.3483,
+              "netkosten": 7.46648,
+              "netkostenExclNacht": 6.13985
+            },
+            "zenneDijle": {
+              "capaciteit": 59.1475,
+              "netkosten": 6.42466,
+              "netkostenExclNacht": 5.4073
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1321868/nl-be-engie-dynamic-electricity-december-2025.pdf"
+        },
+        "2026-01": {
+          "aankoop": {
+            "A_excl_btw": 1.019,
+            "B_excl_btw": 1.0617
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.2965
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 5.03288,
+          "energiebijdrage": 0.20417,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 52.3679,
+              "netkosten": 5.35329,
+              "netkostenExclNacht": 4.81301
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.4055,
+              "netkosten": 5.63676,
+              "netkostenExclNacht": 5.11873
+            },
+            "imewo": {
+              "capaciteit": 57.453,
+              "netkosten": 5.54236,
+              "netkostenExclNacht": 5.01405
+            },
+            "kempen": {
+              "capaciteit": 59.5794,
+              "netkosten": 6.33708,
+              "netkostenExclNacht": 5.6606
+            },
+            "limburg": {
+              "capaciteit": 51.9898,
+              "netkosten": 5.75257,
+              "netkostenExclNacht": 5.18714
+            },
+            "middenVlaanderen": {
+              "capaciteit": 53.1314,
+              "netkosten": 5.27945,
+              "netkostenExclNacht": 4.77831
+            },
+            "west": {
+              "capaciteit": 60.5255,
+              "netkosten": 6.69853,
+              "netkostenExclNacht": 5.99282
+            },
+            "zenneDijle": {
+              "capaciteit": 59.4902,
+              "netkosten": 5.87156,
+              "netkostenExclNacht": 5.31543
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1324042/nl-be-engie-dynamic-electricity-januari-2026.pdf"
+        },
+        "2026-02": {
+          "aankoop": {
+            "A_excl_btw": 1.019,
+            "B_excl_btw": 1.0617
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.2965
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 5.03288,
+          "energiebijdrage": 0.20417,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 52.3679,
+              "netkosten": 5.35329,
+              "netkostenExclNacht": 4.81301
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.4055,
+              "netkosten": 5.63676,
+              "netkostenExclNacht": 5.11873
+            },
+            "imewo": {
+              "capaciteit": 57.453,
+              "netkosten": 5.54236,
+              "netkostenExclNacht": 5.01405
+            },
+            "kempen": {
+              "capaciteit": 59.5794,
+              "netkosten": 6.33708,
+              "netkostenExclNacht": 5.6606
+            },
+            "limburg": {
+              "capaciteit": 51.9898,
+              "netkosten": 5.75257,
+              "netkostenExclNacht": 5.18714
+            },
+            "middenVlaanderen": {
+              "capaciteit": 53.1314,
+              "netkosten": 5.27945,
+              "netkostenExclNacht": 4.77831
+            },
+            "west": {
+              "capaciteit": 60.5255,
+              "netkosten": 6.69853,
+              "netkostenExclNacht": 5.99282
+            },
+            "zenneDijle": {
+              "capaciteit": 59.4902,
+              "netkosten": 5.87156,
+              "netkostenExclNacht": 5.31543
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1324840/nl-be-engie-dynamic-electricity-februari-2026.pdf"
+        },
+        "2026-03": {
+          "aankoop": {
+            "A_excl_btw": 1.039,
+            "B_excl_btw": 0.8702
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.2965
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 5.03288,
+          "energiebijdrage": 0.20417,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 52.3679,
+              "netkosten": 5.35329,
+              "netkostenExclNacht": 4.81301
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.4055,
+              "netkosten": 5.63676,
+              "netkostenExclNacht": 5.11873
+            },
+            "imewo": {
+              "capaciteit": 57.453,
+              "netkosten": 5.54236,
+              "netkostenExclNacht": 5.01405
+            },
+            "kempen": {
+              "capaciteit": 59.5794,
+              "netkosten": 6.33708,
+              "netkostenExclNacht": 5.6606
+            },
+            "limburg": {
+              "capaciteit": 51.9898,
+              "netkosten": 5.75257,
+              "netkostenExclNacht": 5.18714
+            },
+            "middenVlaanderen": {
+              "capaciteit": 53.1314,
+              "netkosten": 5.27945,
+              "netkostenExclNacht": 4.77831
+            },
+            "west": {
+              "capaciteit": 60.5255,
+              "netkosten": 6.69853,
+              "netkostenExclNacht": 5.99282
+            },
+            "zenneDijle": {
+              "capaciteit": 59.4902,
+              "netkosten": 5.87156,
+              "netkostenExclNacht": 5.31543
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1325127/nl-be-engie-dynamic-electricity-maart-2026.pdf"
+        },
+        "2026-04": {
+          "aankoop": {
+            "A_excl_btw": 1.039,
+            "B_excl_btw": 0.8702
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.3135
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 5.03288,
+          "energiebijdrage": 0.20417,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 52.3679,
+              "netkosten": 5.35329,
+              "netkostenExclNacht": 4.81301
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.4055,
+              "netkosten": 5.63676,
+              "netkostenExclNacht": 5.11873
+            },
+            "imewo": {
+              "capaciteit": 57.453,
+              "netkosten": 5.54236,
+              "netkostenExclNacht": 5.01405
+            },
+            "kempen": {
+              "capaciteit": 59.5794,
+              "netkosten": 6.33708,
+              "netkostenExclNacht": 5.6606
+            },
+            "limburg": {
+              "capaciteit": 51.9898,
+              "netkosten": 5.75257,
+              "netkostenExclNacht": 5.18714
+            },
+            "middenVlaanderen": {
+              "capaciteit": 53.1314,
+              "netkosten": 5.27945,
+              "netkostenExclNacht": 4.77831
+            },
+            "west": {
+              "capaciteit": 60.5255,
+              "netkosten": 6.69853,
+              "netkostenExclNacht": 5.99282
+            },
+            "zenneDijle": {
+              "capaciteit": 59.4902,
+              "netkosten": 5.87156,
+              "netkostenExclNacht": 5.31543
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1326176/nl-be-engie-dynamic-electricity-april-2026.pdf"
         },
         "2026-05": {
-          "_source": "https://dtcmedia.s3.eu-central-1.amazonaws.com/tariffcard/1326954/nl-be-engie-dynamic-electricity-mei-2026.pdf",
           "aankoop": {
             "A_excl_btw": 1.039,
             "B_excl_btw": 0.7639
@@ -242,40 +1044,438 @@
             "B": -1.3135
           },
           "wkk_gsc_combined": 1.582,
+          "accijns": 5.03288,
+          "energiebijdrage": 0.20417,
           "regions": {
             "antwerpen": {
+              "capaciteit": 52.3679,
               "netkosten": 5.35329,
-              "capaciteit": 52.3679
+              "netkostenExclNacht": 4.81301
             },
             "halleVilvoorde": {
+              "capaciteit": 59.4055,
               "netkosten": 5.63676,
-              "capaciteit": 59.4055
+              "netkostenExclNacht": 5.11873
             },
             "imewo": {
+              "capaciteit": 57.453,
               "netkosten": 5.54236,
-              "capaciteit": 57.453
+              "netkostenExclNacht": 5.01405
             },
             "kempen": {
+              "capaciteit": 59.5794,
               "netkosten": 6.33708,
-              "capaciteit": 59.5794
+              "netkostenExclNacht": 5.6606
             },
             "limburg": {
+              "capaciteit": 51.9898,
               "netkosten": 5.75257,
-              "capaciteit": 51.9898
+              "netkostenExclNacht": 5.18714
             },
             "middenVlaanderen": {
+              "capaciteit": 53.1314,
               "netkosten": 5.27945,
-              "capaciteit": 53.1314
+              "netkostenExclNacht": 4.77831
             },
             "west": {
+              "capaciteit": 60.5255,
               "netkosten": 6.69853,
-              "capaciteit": 60.5255
+              "netkostenExclNacht": 5.99282
             },
             "zenneDijle": {
+              "capaciteit": 59.4902,
               "netkosten": 5.87156,
-              "capaciteit": 59.4902
+              "netkostenExclNacht": 5.31543
             }
-          }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1326954/nl-be-engie-dynamic-electricity-mei-2026.pdf"
+        },
+        "2026-06": {
+          "aankoop": {
+            "A_excl_btw": 1.039,
+            "B_excl_btw": 0.8702
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.3135
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 5.03288,
+          "energiebijdrage": 0.20417,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 52.3679,
+              "netkosten": 5.35329,
+              "netkostenExclNacht": 4.81301
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.4055,
+              "netkosten": 5.63676,
+              "netkostenExclNacht": 5.11873
+            },
+            "imewo": {
+              "capaciteit": 57.453,
+              "netkosten": 5.54236,
+              "netkostenExclNacht": 5.01405
+            },
+            "kempen": {
+              "capaciteit": 59.5794,
+              "netkosten": 6.33708,
+              "netkostenExclNacht": 5.6606
+            },
+            "limburg": {
+              "capaciteit": 51.9898,
+              "netkosten": 5.75257,
+              "netkostenExclNacht": 5.18714
+            },
+            "middenVlaanderen": {
+              "capaciteit": 53.1314,
+              "netkosten": 5.27945,
+              "netkostenExclNacht": 4.77831
+            },
+            "west": {
+              "capaciteit": 60.5255,
+              "netkosten": 6.69853,
+              "netkostenExclNacht": 5.99282
+            },
+            "zenneDijle": {
+              "capaciteit": 59.4902,
+              "netkosten": 5.87156,
+              "netkostenExclNacht": 5.31543
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1327348/nl-be-engie-dynamic-electricity-juni-2026.pdf"
+        },
+        "2026-07": {
+          "aankoop": {
+            "A_excl_btw": 1.039,
+            "B_excl_btw": 0.7134
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.3135
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 5.03288,
+          "energiebijdrage": 0.20417,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 52.3679,
+              "netkosten": 5.35329,
+              "netkostenExclNacht": 4.81301
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.4055,
+              "netkosten": 5.63676,
+              "netkostenExclNacht": 5.11873
+            },
+            "imewo": {
+              "capaciteit": 57.453,
+              "netkosten": 5.54236,
+              "netkostenExclNacht": 5.01405
+            },
+            "kempen": {
+              "capaciteit": 59.5794,
+              "netkosten": 6.33708,
+              "netkostenExclNacht": 5.6606
+            },
+            "limburg": {
+              "capaciteit": 51.9898,
+              "netkosten": 5.75257,
+              "netkostenExclNacht": 5.18714
+            },
+            "middenVlaanderen": {
+              "capaciteit": 53.1314,
+              "netkosten": 5.27945,
+              "netkostenExclNacht": 4.77831
+            },
+            "west": {
+              "capaciteit": 60.5255,
+              "netkosten": 6.69853,
+              "netkostenExclNacht": 5.99282
+            },
+            "zenneDijle": {
+              "capaciteit": 59.4902,
+              "netkosten": 5.87156,
+              "netkostenExclNacht": 5.31543
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1328703/nl-be-engie-dynamic-electricity-juli-2026.pdf"
+        },
+        "2026-08": {
+          "aankoop": {
+            "A_excl_btw": 1.039,
+            "B_excl_btw": 0.7134
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.3135
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 4.876,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 52.3679,
+              "netkosten": 5.35329,
+              "netkostenExclNacht": 4.81301
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.4055,
+              "netkosten": 5.63676,
+              "netkostenExclNacht": 5.11873
+            },
+            "imewo": {
+              "capaciteit": 57.453,
+              "netkosten": 5.54236,
+              "netkostenExclNacht": 5.01405
+            },
+            "kempen": {
+              "capaciteit": 59.5794,
+              "netkosten": 6.33708,
+              "netkostenExclNacht": 5.6606
+            },
+            "limburg": {
+              "capaciteit": 51.9898,
+              "netkosten": 5.75257,
+              "netkostenExclNacht": 5.18714
+            },
+            "middenVlaanderen": {
+              "capaciteit": 53.1314,
+              "netkosten": 5.27945,
+              "netkostenExclNacht": 4.77831
+            },
+            "west": {
+              "capaciteit": 60.5255,
+              "netkosten": 6.69853,
+              "netkostenExclNacht": 5.99282
+            },
+            "zenneDijle": {
+              "capaciteit": 59.4902,
+              "netkosten": 5.87156,
+              "netkostenExclNacht": 5.31543
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1328961/nl-be-engie-dynamic-electricity-augustus-2026.pdf"
+        },
+        "2026-09": {
+          "aankoop": {
+            "A_excl_btw": 1.039,
+            "B_excl_btw": 0.7134
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.3135
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 4.876,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 52.3679,
+              "netkosten": 5.35329,
+              "netkostenExclNacht": 4.81301
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.4055,
+              "netkosten": 5.63676,
+              "netkostenExclNacht": 5.11873
+            },
+            "imewo": {
+              "capaciteit": 57.453,
+              "netkosten": 5.54236,
+              "netkostenExclNacht": 5.01405
+            },
+            "kempen": {
+              "capaciteit": 59.5794,
+              "netkosten": 6.33708,
+              "netkostenExclNacht": 5.6606
+            },
+            "limburg": {
+              "capaciteit": 51.9898,
+              "netkosten": 5.75257,
+              "netkostenExclNacht": 5.18714
+            },
+            "middenVlaanderen": {
+              "capaciteit": 53.1314,
+              "netkosten": 5.27945,
+              "netkostenExclNacht": 4.77831
+            },
+            "west": {
+              "capaciteit": 60.5255,
+              "netkosten": 6.69853,
+              "netkostenExclNacht": 5.99282
+            },
+            "zenneDijle": {
+              "capaciteit": 59.4902,
+              "netkosten": 5.87156,
+              "netkostenExclNacht": 5.31543
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1329896/nl-be-engie-dynamic-electricity-september-2026.pdf"
+        },
+        "2026-10": {
+          "aankoop": {
+            "A_excl_btw": 1.039,
+            "B_excl_btw": 0.7134
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.3135
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 4.876,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 52.3679,
+              "netkosten": 5.35329,
+              "netkostenExclNacht": 4.81301
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.4055,
+              "netkosten": 5.63676,
+              "netkostenExclNacht": 5.11873
+            },
+            "imewo": {
+              "capaciteit": 57.453,
+              "netkosten": 5.54236,
+              "netkostenExclNacht": 5.01405
+            },
+            "kempen": {
+              "capaciteit": 59.5794,
+              "netkosten": 6.33708,
+              "netkostenExclNacht": 5.6606
+            },
+            "limburg": {
+              "capaciteit": 51.9898,
+              "netkosten": 5.75257,
+              "netkostenExclNacht": 5.18714
+            },
+            "middenVlaanderen": {
+              "capaciteit": 53.1314,
+              "netkosten": 5.27945,
+              "netkostenExclNacht": 4.77831
+            },
+            "west": {
+              "capaciteit": 60.5255,
+              "netkosten": 6.69853,
+              "netkostenExclNacht": 5.99282
+            },
+            "zenneDijle": {
+              "capaciteit": 59.4902,
+              "netkosten": 5.87156,
+              "netkostenExclNacht": 5.31543
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1331159/nl-be-engie-dynamic-electricity-oktober-2026.pdf"
+        },
+        "2026-11": {
+          "aankoop": {
+            "A_excl_btw": 1.039,
+            "B_excl_btw": 0.7134
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.3135
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 4.4732,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 52.3679,
+              "netkosten": 5.35329,
+              "netkostenExclNacht": 4.81301
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.4055,
+              "netkosten": 5.63676,
+              "netkostenExclNacht": 5.11873
+            },
+            "imewo": {
+              "capaciteit": 57.453,
+              "netkosten": 5.54236,
+              "netkostenExclNacht": 5.01405
+            },
+            "kempen": {
+              "capaciteit": 59.5794,
+              "netkosten": 6.33708,
+              "netkostenExclNacht": 5.6606
+            },
+            "limburg": {
+              "capaciteit": 51.9898,
+              "netkosten": 5.75257,
+              "netkostenExclNacht": 5.18714
+            },
+            "middenVlaanderen": {
+              "capaciteit": 53.1314,
+              "netkosten": 5.27945,
+              "netkostenExclNacht": 4.77831
+            },
+            "west": {
+              "capaciteit": 60.5255,
+              "netkosten": 6.69853,
+              "netkostenExclNacht": 5.99282
+            },
+            "zenneDijle": {
+              "capaciteit": 59.4902,
+              "netkosten": 5.87156,
+              "netkostenExclNacht": 5.31543
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1332394/nl-be-engie-dynamic-electricity-november-2026.pdf"
+        },
+        "2026-12": {
+          "aankoop": {
+            "A_excl_btw": 1.039,
+            "B_excl_btw": 0.7134
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.3135
+          },
+          "wkk_gsc_combined": 1.582,
+          "accijns": 4.4732,
+          "regions": {
+            "antwerpen": {
+              "capaciteit": 52.3679,
+              "netkosten": 5.35329,
+              "netkostenExclNacht": 4.81301
+            },
+            "halleVilvoorde": {
+              "capaciteit": 59.4055,
+              "netkosten": 5.63676,
+              "netkostenExclNacht": 5.11873
+            },
+            "imewo": {
+              "capaciteit": 57.453,
+              "netkosten": 5.54236,
+              "netkostenExclNacht": 5.01405
+            },
+            "kempen": {
+              "capaciteit": 59.5794,
+              "netkosten": 6.33708,
+              "netkostenExclNacht": 5.6606
+            },
+            "limburg": {
+              "capaciteit": 51.9898,
+              "netkosten": 5.75257,
+              "netkostenExclNacht": 5.18714
+            },
+            "middenVlaanderen": {
+              "capaciteit": 53.1314,
+              "netkosten": 5.27945,
+              "netkostenExclNacht": 4.77831
+            },
+            "west": {
+              "capaciteit": 60.5255,
+              "netkosten": 6.69853,
+              "netkostenExclNacht": 5.99282
+            },
+            "zenneDijle": {
+              "capaciteit": 59.4902,
+              "netkosten": 5.87156,
+              "netkostenExclNacht": 5.31543
+            }
+          },
+          "_source_url": "https://media.daretocompare.eu/be/tariffcard/1333148/nl-be-engie-dynamic-electricity-december-2026.pdf"
         }
       }
     }
