@@ -137,8 +137,15 @@
       <select id="region"></select>
     </div>
   </div>
+  <div class="grid-3" style="margin-top: 10px;">
+    <div>
+      <label for="peildatum">Formule geldig op</label>
+      <input type="date" id="peildatum">
+    </div>
+  </div>
   <p style="font-size: 12px; color: #666; margin: 10px 0 0;">
     Kies de maand waarin je contract is afgesloten of (bij verlenging) de maand waarvan Engie/leverancier de prijzen heeft doorgegeven. Dynamische contracten leggen de formule 1 jaar vast.
+    Accijns en Fluvius-nettarieven hangen niet af van je contract maar van de datum: kies bij "Formule geldig op" de dag waarvoor je de formule wil (standaard vandaag). Zo kan je bv. vooraf de formule vanaf 1 januari berekenen.
   </p>
 
   <details>
@@ -260,8 +267,8 @@
 </footer>
 
 <script>
-const FED_ACCIJNS_FALLBACK = 5.03288;
-const ENERGIEBIJDRAGE_FALLBACK = 0.20417;
+const FED_ACCIJNS_FALLBACK = 4.4732;   // vanaf 01/11/2026, incl. btw
+const ENERGIEBIJDRAGE_FALLBACK = 0;     // sinds 01/08/2026 in de accijns
 const BTW = 1.06;
 
 const FALLBACK_REGIONS = {
@@ -329,12 +336,14 @@ function init() {
   });
   sup.value = Object.keys(CONFIG.suppliers)[0];
   reg.value = 'antwerpen';
+  $('peildatum').value = new Date().toISOString().slice(0, 10);
 
   populateMonths();
 
   sup.addEventListener('change', () => { populateMonths(); resetAll(); });
   $('month').addEventListener('change', resetAll);
   reg.addEventListener('change', resetAll);
+  $('peildatum').addEventListener('change', resetAll);
   ['aA','aB','wkk_gsc','enbij','accijns','netkosten','vA','vB'].forEach(id => {
     $(id).addEventListener('input', recalc);
   });
@@ -412,8 +421,13 @@ function resetAll() {
     const r = (t.regions && t.regions[regionKey]) || CONFIG.regions[regionKey] || {};
     $('netkosten').value = r.netkosten !== undefined ? r.netkosten : '';
   }
-  $('enbij').value = CONFIG.common.energiebijdrage || ENERGIEBIJDRAGE_FALLBACK;
-  $('accijns').value = CONFIG.common.accijns_3000_20000_kWh || FED_ACCIJNS_FALLBACK;
+  // Heffingen en nettarieven volgens de peildatum (niet volgens de contractmaand)
+  const dag = $('peildatum').value || new Date().toISOString().slice(0, 10);
+  const h = (CONFIG.common.heffingen || []).filter(x => x.vanaf <= dag).sort((a, b) => a.vanaf < b.vanaf ? -1 : 1).pop();
+  $('enbij').value = h ? h.energiebijdrage : (CONFIG.common.energiebijdrage ?? ENERGIEBIJDRAGE_FALLBACK);
+  $('accijns').value = h ? h.accijns : (CONFIG.common.accijns_3000_20000_kWh ?? FED_ACCIJNS_FALLBACK);
+  const nj = (CONFIG.common.netkosten_per_jaar || {})[dag.slice(0, 4)];
+  if (nj && nj[regionKey] && nj[regionKey].netkosten !== undefined) $('netkosten').value = nj[regionKey].netkosten;
   recalc();
 }
 

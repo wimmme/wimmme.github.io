@@ -197,6 +197,9 @@ def parse_engie_pdf(text: str) -> TariffData:
         r"Verbruik tussen 3\.000\s*[&en]+\s*20\.000\s*kWh\s+([\d,.]+)",
         text,
     )
+    if not accijns_match:
+        # Sinds 01/08/2026 geen verbruiksschijven meer: "Alle verbruiken 4,87600"
+        accijns_match = re.search(r"Alle verbruiken\s+([\d,.]+)", text)
     accijns = to_float(accijns_match.group(1)) if accijns_match else None
 
     # Energiebijdrage
@@ -316,6 +319,15 @@ def main(argv: Optional[List[str]] = None) -> int:
         },
         "suppliers": {},
     }
+
+    # Handmatig onderhouden gegevens (heffingen per datum, nettarieven per jaar) niet overschrijven
+    try:
+        with open(args.output, encoding="utf-8") as fh:
+            vorige = json.load(fh)
+        for k, v in (vorige.get("common") or {}).items():
+            output["common"].setdefault(k, v)
+    except (OSError, ValueError):
+        pass
 
     for supplier_id in suppliers:
         try:

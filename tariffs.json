@@ -3,18 +3,137 @@
   "_note": "Seed data extracted from durfbesparen.be PDFs. Run scraper.py to refresh.",
   "common": {
     "btw": 1.06,
-    "accijns_3000_20000_kWh": 5.03288,
-    "energiebijdrage": 0.20417
+    "accijns_3000_20000_kWh": 4.4732,
+    "energiebijdrage": 0.0,
+    "_heffingen_note": "Accijns en nettarieven hangen af van de datum waarop de prijs geldt, niet van de contractmaand. Bedragen in c€/kWh incl. 6% btw. Bron accijns: programmawet 30/05/2026 en wet 25/10/2026 (geen verbruiksschijven meer, energiebijdrage zit sinds 01/08/2026 in de accijns). Bron nettarieven: tariefkaarten 2026 en Vlaamse Nutsregulator (via june.energy) voor 2027.",
+    "heffingen": [
+      {
+        "vanaf": "2025-01-01",
+        "accijns": 5.03288,
+        "energiebijdrage": 0.20417
+      },
+      {
+        "vanaf": "2026-08-01",
+        "accijns": 4.876,
+        "energiebijdrage": 0.0
+      },
+      {
+        "vanaf": "2026-11-01",
+        "accijns": 4.4732,
+        "energiebijdrage": 0.0
+      },
+      {
+        "vanaf": "2027-01-01",
+        "accijns": 4.1552,
+        "energiebijdrage": 0.0
+      },
+      {
+        "vanaf": "2028-01-01",
+        "accijns": 3.8372,
+        "energiebijdrage": 0.0
+      },
+      {
+        "vanaf": "2029-01-01",
+        "accijns": 3.6252,
+        "energiebijdrage": 0.0
+      }
+    ],
+    "netkosten_per_jaar": {
+      "2026": {
+        "antwerpen": {
+          "netkosten": 5.35329,
+          "capaciteit": 52.3679
+        },
+        "halleVilvoorde": {
+          "netkosten": 5.63676,
+          "capaciteit": 59.4055
+        },
+        "imewo": {
+          "netkosten": 5.54236,
+          "capaciteit": 57.453
+        },
+        "kempen": {
+          "netkosten": 6.33708,
+          "capaciteit": 59.5794
+        },
+        "limburg": {
+          "netkosten": 5.75257,
+          "capaciteit": 51.9898
+        },
+        "middenVlaanderen": {
+          "netkosten": 5.27945,
+          "capaciteit": 53.1314
+        },
+        "west": {
+          "netkosten": 6.69853,
+          "capaciteit": 60.5255
+        },
+        "zenneDijle": {
+          "netkosten": 5.87156,
+          "capaciteit": 59.4902
+        }
+      },
+      "2027": {
+        "antwerpen": {
+          "netkosten": 5.68,
+          "capaciteit": 57.1
+        },
+        "halleVilvoorde": {
+          "netkosten": 5.9,
+          "capaciteit": 63.36
+        },
+        "imewo": {
+          "netkosten": 5.88,
+          "capaciteit": 61.02
+        },
+        "kempen": {
+          "netkosten": 6.85,
+          "capaciteit": 64.92
+        },
+        "limburg": {
+          "netkosten": 6.25,
+          "capaciteit": 57.46
+        },
+        "middenVlaanderen": {
+          "netkosten": 6.01,
+          "capaciteit": 59.02
+        },
+        "west": {
+          "netkosten": 7.22,
+          "capaciteit": 66.2
+        },
+        "zenneDijle": {
+          "netkosten": 6.2,
+          "capaciteit": 62.39
+        }
+      }
+    }
   },
   "regions": {
-    "antwerpen":        { "name": "Antwerpen" },
-    "halleVilvoorde":   { "name": "Halle-Vilvoorde" },
-    "imewo":            { "name": "Imewo" },
-    "kempen":           { "name": "Kempen" },
-    "limburg":          { "name": "Limburg" },
-    "middenVlaanderen": { "name": "Midden-Vlaanderen" },
-    "west":             { "name": "West-Vlaanderen" },
-    "zenneDijle":       { "name": "Zenne-Dijle" }
+    "antwerpen": {
+      "name": "Antwerpen"
+    },
+    "halleVilvoorde": {
+      "name": "Halle-Vilvoorde"
+    },
+    "imewo": {
+      "name": "Imewo"
+    },
+    "kempen": {
+      "name": "Kempen"
+    },
+    "limburg": {
+      "name": "Limburg"
+    },
+    "middenVlaanderen": {
+      "name": "Midden-Vlaanderen"
+    },
+    "west": {
+      "name": "West-Vlaanderen"
+    },
+    "zenneDijle": {
+      "name": "Zenne-Dijle"
+    }
   },
   "suppliers": {
     "engie": {
@@ -22,50 +141,140 @@
       "tariffs": {
         "2025-03": {
           "_source": "https://dtcmedia.s3.eu-central-1.amazonaws.com/tariffcard/1235813/nl-be-engie-dynamic-electricity-maart-2025.pdf",
-          "aankoop": { "A_excl_btw": 1.000, "B_excl_btw": 1.3160 },
-          "verkoop": { "A": 1.000, "B": -1.3050 },
+          "aankoop": {
+            "A_excl_btw": 1.0,
+            "B_excl_btw": 1.316
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.305
+          },
           "wkk_gsc_combined": 1.582,
           "regions": {
-            "antwerpen":        { "netkosten": 5.99008, "capaciteit": 53.2565 },
-            "halleVilvoorde":   { "netkosten": 6.20395, "capaciteit": 59.5556 },
-            "imewo":            { "netkosten": 6.24373, "capaciteit": 56.4367 },
-            "kempen":           { "netkosten": 6.43857, "capaciteit": 56.2987 },
-            "limburg":          { "netkosten": 6.79740, "capaciteit": 51.8057 },
-            "middenVlaanderen": { "netkosten": 5.60719, "capaciteit": 51.9852 },
-            "west":             { "netkosten": 7.46648, "capaciteit": 60.3483 },
-            "zenneDijle":       { "netkosten": 6.42466, "capaciteit": 59.1475 }
+            "antwerpen": {
+              "netkosten": 5.99008,
+              "capaciteit": 53.2565
+            },
+            "halleVilvoorde": {
+              "netkosten": 6.20395,
+              "capaciteit": 59.5556
+            },
+            "imewo": {
+              "netkosten": 6.24373,
+              "capaciteit": 56.4367
+            },
+            "kempen": {
+              "netkosten": 6.43857,
+              "capaciteit": 56.2987
+            },
+            "limburg": {
+              "netkosten": 6.7974,
+              "capaciteit": 51.8057
+            },
+            "middenVlaanderen": {
+              "netkosten": 5.60719,
+              "capaciteit": 51.9852
+            },
+            "west": {
+              "netkosten": 7.46648,
+              "capaciteit": 60.3483
+            },
+            "zenneDijle": {
+              "netkosten": 6.42466,
+              "capaciteit": 59.1475
+            }
           }
         },
         "2026-02": {
           "_source": "https://dtcmedia.s3.eu-central-1.amazonaws.com/tariffcard/1324840/nl-be-engie-dynamic-electricity-februari-2026.pdf",
-          "aankoop": { "A_excl_btw": 1.019, "B_excl_btw": 1.0617 },
-          "verkoop": { "A": 1.000, "B": -1.2965 },
+          "aankoop": {
+            "A_excl_btw": 1.019,
+            "B_excl_btw": 1.0617
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.2965
+          },
           "wkk_gsc_combined": 1.582,
           "regions": {
-            "antwerpen":        { "netkosten": 5.35329, "capaciteit": 52.3679 },
-            "halleVilvoorde":   { "netkosten": 5.63676, "capaciteit": 59.4055 },
-            "imewo":            { "netkosten": 5.54236, "capaciteit": 57.4530 },
-            "kempen":           { "netkosten": 6.33708, "capaciteit": 59.5794 },
-            "limburg":          { "netkosten": 5.75257, "capaciteit": 51.9898 },
-            "middenVlaanderen": { "netkosten": 5.27945, "capaciteit": 53.1314 },
-            "west":             { "netkosten": 6.69853, "capaciteit": 60.5255 },
-            "zenneDijle":       { "netkosten": 5.87156, "capaciteit": 59.4902 }
+            "antwerpen": {
+              "netkosten": 5.35329,
+              "capaciteit": 52.3679
+            },
+            "halleVilvoorde": {
+              "netkosten": 5.63676,
+              "capaciteit": 59.4055
+            },
+            "imewo": {
+              "netkosten": 5.54236,
+              "capaciteit": 57.453
+            },
+            "kempen": {
+              "netkosten": 6.33708,
+              "capaciteit": 59.5794
+            },
+            "limburg": {
+              "netkosten": 5.75257,
+              "capaciteit": 51.9898
+            },
+            "middenVlaanderen": {
+              "netkosten": 5.27945,
+              "capaciteit": 53.1314
+            },
+            "west": {
+              "netkosten": 6.69853,
+              "capaciteit": 60.5255
+            },
+            "zenneDijle": {
+              "netkosten": 5.87156,
+              "capaciteit": 59.4902
+            }
           }
         },
         "2026-05": {
           "_source": "https://dtcmedia.s3.eu-central-1.amazonaws.com/tariffcard/1326954/nl-be-engie-dynamic-electricity-mei-2026.pdf",
-          "aankoop": { "A_excl_btw": 1.039, "B_excl_btw": 0.7639 },
-          "verkoop": { "A": 1.000, "B": -1.3135 },
+          "aankoop": {
+            "A_excl_btw": 1.039,
+            "B_excl_btw": 0.7639
+          },
+          "verkoop": {
+            "A": 1.0,
+            "B": -1.3135
+          },
           "wkk_gsc_combined": 1.582,
           "regions": {
-            "antwerpen":        { "netkosten": 5.35329, "capaciteit": 52.3679 },
-            "halleVilvoorde":   { "netkosten": 5.63676, "capaciteit": 59.4055 },
-            "imewo":            { "netkosten": 5.54236, "capaciteit": 57.4530 },
-            "kempen":           { "netkosten": 6.33708, "capaciteit": 59.5794 },
-            "limburg":          { "netkosten": 5.75257, "capaciteit": 51.9898 },
-            "middenVlaanderen": { "netkosten": 5.27945, "capaciteit": 53.1314 },
-            "west":             { "netkosten": 6.69853, "capaciteit": 60.5255 },
-            "zenneDijle":       { "netkosten": 5.87156, "capaciteit": 59.4902 }
+            "antwerpen": {
+              "netkosten": 5.35329,
+              "capaciteit": 52.3679
+            },
+            "halleVilvoorde": {
+              "netkosten": 5.63676,
+              "capaciteit": 59.4055
+            },
+            "imewo": {
+              "netkosten": 5.54236,
+              "capaciteit": 57.453
+            },
+            "kempen": {
+              "netkosten": 6.33708,
+              "capaciteit": 59.5794
+            },
+            "limburg": {
+              "netkosten": 5.75257,
+              "capaciteit": 51.9898
+            },
+            "middenVlaanderen": {
+              "netkosten": 5.27945,
+              "capaciteit": 53.1314
+            },
+            "west": {
+              "netkosten": 6.69853,
+              "capaciteit": 60.5255
+            },
+            "zenneDijle": {
+              "netkosten": 5.87156,
+              "capaciteit": 59.4902
+            }
           }
         }
       }
